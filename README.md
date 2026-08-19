@@ -30,7 +30,9 @@ The model trains on daily restaurant/pizzeria activity data (`police.txt`):
 - **Language:** Python 3
 - **Data Processing & Math:** `NumPy`
 
-<img width="404" height="528" alt="Снимок экрана — 2026-08-19 в 20 11 15" src="https://github.com/user-attachments/assets/946975f9-fc33-407c-8f92-27285a36186b" />
+## Result
+
+<img width="390" height="527" alt="Снимок экрана — 2026-08-19 в 20 38 56" src="https://github.com/user-attachments/assets/14cb27ae-2959-425f-9529-3611a058d614" />
 
 ## Repository Structure
 
